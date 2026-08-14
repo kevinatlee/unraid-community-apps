@@ -1,32 +1,30 @@
-# Community Apps Starter Template
+# Kevin Atlee's Unraid Community Apps
 
-Use this repository as a GitHub template when you want a clean starting point for a new Community Apps submission repository.
+Community Applications metadata for Unraid apps maintained by Kevin Atlee.
 
-## Quick Start
+This repository contains Unraid Community Applications submission and install templates only. Application source code, releases, documentation, and project-specific issue tracking remain in each application's own repository.
 
-1. Click **Use this template** on GitHub and create your own repository.
-2. Replace the placeholder values in `ca_profile.xml`, `templates/example-app.xml`, and `plugins/example-plugin.xml`.
-3. Replace `icon.svg` with your own repository icon, or update `ca_profile.xml` to point at a hosted icon you control.
-4. Keep one XML file per Docker app under `templates/`.
-5. Keep one XML wrapper per plugin under `plugins/`.
-6. Delete the example files you do not need.
-7. Commit and push your repository.
-8. Run **Validate** and **Scan** in the Community Apps submit flow: `/submit`.
+## Apps
 
-## Starter Files
+| App | Source | Description |
+| --- | --- | --- |
+| [HomeboxLabel](https://github.com/kevinatlee/HomeboxLabel) | `kevinatlee/HomeboxLabel` | External label-rendering service for Homebox, including 4 x 6 location labels and QR-code links back to Homebox. |
+| [Words](https://github.com/kevinatlee/Words) | `kevinatlee/Words` | Self-hosted real-time letter-grid party game for a shared display and player phones. |
 
-- `README.md`: onboarding notes for whoever maintains the repository.
-- `LICENSE`: starter MIT license text. Replace the placeholder copyright line.
-- `.gitignore`: keeps common OS junk out of the repo.
-- `icon.svg`: starter repository icon referenced by `ca_profile.xml`.
-- `ca_profile.xml`: repository overview and support metadata shown in Community Apps.
-- `templates/example-app.xml`: starter Docker application template.
-- `plugins/example-plugin.xml`: starter plugin wrapper.
+## Repository layout
 
-## Submission Notes
+- `ca_profile.xml` — maintainer/repository metadata shown in Community Applications.
+- `templates/homeboxlabel.xml` — HomeboxLabel Docker template.
+- `templates/words.xml` — Words Docker template.
 
-- Keep `ca_profile.xml` in the repository root.
-- Every Docker app entry needs a `<Repository>` tag.
-- Every plugin entry needs a `<PluginURL>` tag.
-- Keep each template's `TemplateURL` pointed at the raw GitHub URL for that exact XML file.
-- Use an OSI-approved license before submitting.
+Future Unraid Docker apps maintained by this account will be added as additional XML files under `templates/`.
+
+## Maintenance
+
+Each Docker app has one XML template in this repository. The template's `TemplateURL` points to the raw URL for that exact XML file here, while project and support links continue to point to the application's source repository.
+
+After meaningful template changes, run **Validate** and **Scan** in the Unraid Community Apps submission portal before publishing or updating the repository.
+
+## License
+
+The Community Applications metadata in this repository is licensed under the MIT License. Individual applications retain the licenses declared in their own source repositories.
